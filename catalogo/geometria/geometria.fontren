@@ -1,5 +1,5 @@
+global double pi = 3.1415926;
 double circle(radio) {
-    double pi = 3.1415296;
     double area = pi * (radio**2);
     return area;
 }
