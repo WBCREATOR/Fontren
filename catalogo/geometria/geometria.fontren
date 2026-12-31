@@ -1,6 +1,5 @@
 double circle(radio) {
     const pi => {double = 3.1415296 };
     double area = pi * (radio**2);
-
     return area;
 }
