@@ -1,0 +1,8 @@
+{
+  "name": "geometria",
+  "version": "1.0.0",
+  "description": "Áreas de figuras sencillas",
+  "fontren": "2.0.0",
+  "dependencies": {},
+  "files": ["geometria.fontren"]
+}
